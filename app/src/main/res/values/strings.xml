@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Battery Cutoff</string>
+    <string name="a11y_description">Battery Cutoff uses this only when your battery reaches the cutoff level you set: it locks the screen, or opens the power menu and taps \"Power off\". It does not read, collect or send anything you type or see. Nothing happens while the battery is above your cutoff.</string>
+</resources>
